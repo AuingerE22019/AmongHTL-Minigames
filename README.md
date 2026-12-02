@@ -10,7 +10,7 @@ Ein Minigame ist eine kleine Aufgabe, die der Spieler im Spiel in einem Fenster 
 
 ## Schüler
 
-Stand: Build 2026-12-02
+Stand: Build 2026-12-02.1
 
 Such hier deinen Nachnamen (alphabetisch sortiert): Du siehst, welche deiner Minigames im Spiel sind und welche Nummer sie haben. **S** = Schüler-Aufgabe (weißer Kasten im Spiel), **L** = Lauser-Aufgabe (roter Kasten), die Zahl steht im Kasten und im Fenstertitel. 🆕 = neu seit dem letzten Build, ✏️ = bearbeitet.
 
@@ -44,9 +44,9 @@ Such hier deinen Nachnamen (alphabetisch sortiert): Du siehst, welche deiner Min
 
 ## Status
 
-Stand: Build 2026-12-02
+Stand: Build 2026-12-02.1
 
-🆕 **neu** = seit dem letzten Build (30.11.2026 14:17) dazugekommen, ✏️ **bearbeitet** = seitdem vom Autor oder von uns geändert (neue Fassung, neue Texte).
+🆕 **neu** = seit dem letzten Build (02.12.2026 10:47) dazugekommen, ✏️ **bearbeitet** = seitdem vom Autor oder von uns geändert (neue Fassung, neue Texte).
 
 | Nr. | Typ | Minigame | Autor | Stand | Markierung |
 |---|---|---|---|---|---|
