@@ -10,7 +10,7 @@ Ein Minigame ist eine kleine Aufgabe, die der Spieler im Spiel in einem Fenster 
 
 ## Schüler
 
-Stand: Build 2026-12-02.1
+Stand: Build 2026-12-09
 
 Such hier deinen Nachnamen (alphabetisch sortiert): Du siehst, welche deiner Minigames im Spiel sind und welche Nummer sie haben. **S** = Schüler-Aufgabe (weißer Kasten im Spiel), **L** = Lauser-Aufgabe (roter Kasten), die Zahl steht im Kasten und im Fenstertitel. 🆕 = neu seit dem letzten Build, ✏️ = bearbeitet.
 
@@ -24,6 +24,7 @@ Such hier deinen Nachnamen (alphabetisch sortiert): Du siehst, welche deiner Min
 | David Hehenberger | S12 | Schaltung verdrahten | im Spiel (seit Build 2026-11-18) |
 | Tobias Hofinger | S4 | Beamer-Fernbedienung reparieren | im Spiel (seit Build 2026-11-01) |
 | Tobias Hofinger | L4 | Beamer sabotieren | im Spiel (seit Build 2026-11-01) |
+| Tobias Hofinger | – | wave-match-minigame | noch nicht im Spiel |
 | Anel Hrvacic | S8 | Kabel sortieren | im Spiel (seit Build 2026-10-14) |
 | Jakob Kaltenböck | S13 | Binärzahl bauen | im Spiel (seit Build 2026-10-14) |
 | L. Klausner | S2 | Tafel löschen | im Spiel (seit Build 2026-11-01) |
@@ -44,9 +45,9 @@ Such hier deinen Nachnamen (alphabetisch sortiert): Du siehst, welche deiner Min
 
 ## Status
 
-Stand: Build 2026-12-02.1
+Stand: Build 2026-12-09
 
-🆕 **neu** = seit dem letzten Build (02.12.2026 10:47) dazugekommen, ✏️ **bearbeitet** = seitdem vom Autor oder von uns geändert (neue Fassung, neue Texte).
+🆕 **neu** = seit dem letzten Build (02.12.2026 12:01) dazugekommen, ✏️ **bearbeitet** = seitdem vom Autor oder von uns geändert (neue Fassung, neue Texte).
 
 | Nr. | Typ | Minigame | Autor | Stand | Markierung |
 |---|---|---|---|---|---|
@@ -74,6 +75,12 @@ Stand: Build 2026-12-02.1
 | 9 | Lauser | Handyregal entsorgen | Elias Redl | im Spiel (seit Build 2026-11-18.2) |  |
 
 Die Nummern stehen im Spiel im Kasten und im Fenstertitel. Schüler (weißer Kasten) und Lauser (roter Kasten) zählen getrennt ab 1. Alle Änderungen stehen in [MINIGAMES-HISTORIE.md](MINIGAMES-HISTORIE.md). Fertige Spiel-Builds (Windows, macOS, Linux) gibt es unter [Releases](https://github.com/AuingerE22019/AmongHTL-Minigames/releases).
+
+### Noch nicht im Spiel
+
+Diese Abgaben liegen im Repo, sind aber (noch) kein Minigame im Spiel:
+
+- **wave-match-minigame** (Tobias Hofinger), Datei `wave-match-minigame.unitypackage`, zuletzt geändert 06.12.2026
 
 <!-- MINIGAMES-LISTE:END -->
 
