@@ -2,12 +2,18 @@
 
 Wann welche Abgabe ins Repo kam, geändert, umbenannt oder entfernt wurde. Quelle ist die Git-Historie dieses Repos (Pakete `.unitypackage`, davor lose Dateien); bei Pull Requests gilt der Zeitpunkt des Merge. Die Datei wird automatisch aus der Git-Historie erzeugt und nicht von Hand geändert.
 
-Stand: Build 2026-12-09.1
+Stand: Build 2026-12-16
 
 Datum und Uhrzeit in Europe/Vienna, neueste zuerst.
 
 | Datum | Minigame | Datei | Ereignis | Autor | Quelle |
 |---|---|---|---|---|---|
+| 13.12.2026 05:07 | Klassenraum verwüsten | `KlassenraumVerwuesten_Lauser.unitypackage` | aktualisiert | Florian Schlager | [`77bcc6d`](https://github.com/AuingerE22019/AmongHTL-Minigames/commit/77bcc6d84598d006e72f4d5bd0b80e889cd0cad3) · [PR #63](https://github.com/AuingerE22019/AmongHTL-Minigames/pull/63) |
+| 13.12.2026 05:07 | Klassenraum aufräumen | `KlassenraumAufraeumen.unitypackage` | aktualisiert | Florian Schlager | [`77bcc6d`](https://github.com/AuingerE22019/AmongHTL-Minigames/commit/77bcc6d84598d006e72f4d5bd0b80e889cd0cad3) · [PR #63](https://github.com/AuingerE22019/AmongHTL-Minigames/pull/63) |
+| 13.12.2026 05:07 | Router reparieren | `RepairRouter_Student.unitypackage` | aktualisiert | Johannes Lakoschek | [`00e6cb6`](https://github.com/AuingerE22019/AmongHTL-Minigames/commit/00e6cb604816bcc771d0b0c00252796b11a03c66) · [PR #61](https://github.com/AuingerE22019/AmongHTL-Minigames/pull/61) |
+| 13.12.2026 05:07 | Router zerstören | `DestroyRouter_Lausa.unitypackage` | aktualisiert | Johannes Lakoschek | [`00e6cb6`](https://github.com/AuingerE22019/AmongHTL-Minigames/commit/00e6cb604816bcc771d0b0c00252796b11a03c66) · [PR #61](https://github.com/AuingerE22019/AmongHTL-Minigames/pull/61) |
+| 10.12.2026 15:41 | CableSortLausa | `CableSortLausa/` | hinzugefügt (lose Dateien, kein Paket) | Anel Hrvacic | [`0d087e5`](https://github.com/AuingerE22019/AmongHTL-Minigames/commit/0d087e59a20db404dbcda089959c23f6ffd76b72) · [PR #55](https://github.com/AuingerE22019/AmongHTL-Minigames/pull/55) |
+| 10.12.2026 15:41 | CableSortGameLausa | `CableSortGameLausa.unitypackage` | hinzugefügt | Anel Hrvacic | [`0d087e5`](https://github.com/AuingerE22019/AmongHTL-Minigames/commit/0d087e59a20db404dbcda089959c23f6ffd76b72) · [PR #55](https://github.com/AuingerE22019/AmongHTL-Minigames/pull/55) |
 | 06.12.2026 05:23 | Signal abgleichen | `wave-match-minigame.unitypackage` | hinzugefügt | Tobias Hofinger | [`fe9002d`](https://github.com/AuingerE22019/AmongHTL-Minigames/commit/fe9002d22835d496123e426ef65ce0a7d5e0b029) · [PR #60](https://github.com/AuingerE22019/AmongHTL-Minigames/pull/60) |
 | 30.11.2026 12:56 | Router zerstören | `DestroyRouter_Lausa.unitypackage` | hinzugefügt | Johannes Lakoschek | [`da5c2a4`](https://github.com/AuingerE22019/AmongHTL-Minigames/commit/da5c2a430a31abee46fec1b42b31d8a99db6cd22) · [PR #57](https://github.com/AuingerE22019/AmongHTL-Minigames/pull/57) |
 | 30.11.2026 12:56 | Router reparieren | `RepairRouter_Student.unitypackage` | hinzugefügt | Johannes Lakoschek | [`4881f27`](https://github.com/AuingerE22019/AmongHTL-Minigames/commit/4881f271c3add5a55170d4a77a5dc0ba2498d12a) · [PR #56](https://github.com/AuingerE22019/AmongHTL-Minigames/pull/56) |
